@@ -1,0 +1,13 @@
+package dev.d3epy.fridge;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class FridgeApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
